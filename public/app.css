@@ -192,3 +192,58 @@ table tbody tr:hover { background: #f5faf6; }
 @media (max-width: 650px) {
   .charts, .catalog-grid, .form-grid { grid-template-columns: 1fr; }
 }
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 60px);
+  padding: clamp(24px, 5vw, 64px);
+  border: 1px solid #d1e4d5;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #e5f1e7, #f5f8ee);
+}
+.home-hero h1 { max-width: 18ch; font-size: clamp(32px, 4vw, 56px); }
+.home-hero p { max-width: 50ch; margin: 16px 0 24px; color: #445b4e; line-height: 1.6; }
+.home-hero .button { min-height: 44px; }
+.home-example { padding: 24px; border-radius: 14px; background: #203b30; color: #f1f8f2; }
+.home-example ul { display: grid; gap: 12px; margin: 16px 0 0; padding-left: 18px; font-size: 14px; line-height: 1.5; }
+.home-example li::marker { color: #bce4c8; }
+.home-guide { margin-top: 30px; }
+.home-guide h2 { font-size: 23px; }
+.home-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 14px 0 0; padding: 0; list-style-position: inside; }
+.home-steps li { padding: 18px; }
+.home-steps li::marker { color: var(--green); font-weight: 750; }
+.home-steps h3 { display: inline; margin: 0; font-size: 15px; }
+.home-steps p { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+
+@media (max-width: 880px) {
+  .home-hero, .home-steps { grid-template-columns: 1fr; }
+}
+
+.home-writing {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+  margin-top: 14px;
+  padding: clamp(16px, 3vw, 26px);
+}
+.home-writing ul { display: grid; gap: 12px; margin: 0; padding-left: 20px; }
+.home-writing li::marker { color: var(--green); }
+.home-writing li, .home-sample p, .home-faq p, .home-next p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+.home-writing strong { color: var(--ink); }
+.home-sample { padding: 18px; border-radius: 10px; background: #edf4ee; }
+.home-sample h3 { margin: 0; font-size: 16px; }
+.home-sample p { margin: 8px 0 0; }
+.home-faq { margin-top: 14px; }
+.home-faq details + details { border-top: 1px solid var(--line); }
+.home-faq summary { cursor: pointer; padding: 14px 18px; font-weight: 650; }
+.home-faq p { margin: 0; padding: 0 18px 14px; max-width: 75ch; }
+.home-next { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: clamp(16px, 3vw, 26px); background: #e5f1e7; }
+.home-next p { margin: 6px 0 0; }
+.home-next .button { min-height: 44px; }
+
+@media (max-width: 880px) {
+  .home-writing { grid-template-columns: 1fr; }
+}
